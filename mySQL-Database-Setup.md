@@ -3,7 +3,7 @@ This "message wall" web app uses a mySQL database to store its information. This
 The Database Name:       **msgWallDemo**
 
 | Table Names    | Description                                                         |
-| -------------- | ------------------------------------------------------------------- | 
+| -------------- |:------------------------------------------------------------------- | 
 | eventLog       | Keep track of system events such as log on and log off              |
 | msgUser        | User/msg relationships such as Likes                                |
 | users          | User profile info and logon info such as a password hash            |
