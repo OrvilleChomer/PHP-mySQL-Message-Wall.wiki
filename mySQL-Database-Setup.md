@@ -11,8 +11,3 @@ The Database Name:       **msgWallDemo**
 | wallMessages   | Contains actual wall messages and comments on those messages        |
 
 
-| Table Names        | Are           | Cool  |
-| ------------------ |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
