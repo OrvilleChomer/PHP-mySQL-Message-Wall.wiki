@@ -14,12 +14,12 @@ This is all the details of the the event which is free-flowing text and can incl
 ### Event Timestamp ###
 When the event occurred on the system. This is based on the database's current System Date at the time.
 
-### User Id###
+### User Id ###
 The Id of the user logged in when the event was triggered. Note that some events occur when a user is _not_ logged in (such as a log on failure), in that case, the user id field will be set to zero (0).
 
-### IP Address###
+### IP Address ###
 The I.P. Address of the user's device (or alleged I.P. Address)!
 
-### Alert Level###
+### Alert Level ###
 Sort of a security importance number. A level zero (0), would be for a msg post or a comment being added.
 A user related operation such as signing up, logging in, or updating user info (including the password) will have a higher value. Security related operations that fail will be logged with the highest alert level value.
